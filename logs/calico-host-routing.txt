@@ -1,0 +1,43 @@
+=== ip link show | grep cali ===
+6: vxlan.calico: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UNKNOWN mode DEFAULT group default qlen 1000
+10: cali8cbf8539f72@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP mode DEFAULT group default qlen 1000
+12: calie732f6c5a23@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP mode DEFAULT group default qlen 1000
+13: calia5a4d7913ac@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP mode DEFAULT group default qlen 1000
+14: caliecd720113c9@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP mode DEFAULT group default qlen 1000
+15: calia0e69fe7caa@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP mode DEFAULT group default qlen 1000
+17: cali6e559c164bc@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP mode DEFAULT group default qlen 1000
+18: cali084a5e5979a@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP mode DEFAULT group default qlen 1000
+19: cali2764f50fe5d@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP mode DEFAULT group default qlen 1000
+20: cali5e8885e8569@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP mode DEFAULT group default qlen 1000
+21: cali3fcda51d926@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP mode DEFAULT group default qlen 1000
+22: calib28d3656331@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP mode DEFAULT group default qlen 1000
+23: cali41055936a3a@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP mode DEFAULT group default qlen 1000
+26: cali2c525b16014@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP mode DEFAULT group default qlen 1000
+27: cali0d5e81fe326@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP mode DEFAULT group default qlen 1000
+28: cali21d82d09e10@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP mode DEFAULT group default qlen 1000
+30: cali4adfc3e201c@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP mode DEFAULT group default qlen 1000
+31: cali859fc8c2dd6@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP mode DEFAULT group default qlen 1000
+
+=== ip route show ===
+default via 192.168.31.1 dev wlp2s0 proto dhcp src 192.168.31.16 metric 600 
+172.17.0.0/16 dev docker0 proto kernel scope link src 172.17.0.1 linkdown 
+172.18.0.0/16 dev br-414fd6c9135f proto kernel scope link src 172.18.0.1 
+192.168.31.0/24 dev wlp2s0 proto kernel scope link src 192.168.31.16 metric 600 
+blackhole 192.168.185.128/26 proto 80 
+192.168.185.130 dev cali8cbf8539f72 scope link 
+192.168.185.132 dev calie732f6c5a23 scope link 
+192.168.185.133 dev calia5a4d7913ac scope link 
+192.168.185.134 dev caliecd720113c9 scope link 
+192.168.185.135 dev calia0e69fe7caa scope link 
+192.168.185.137 dev cali6e559c164bc scope link 
+192.168.185.138 dev cali084a5e5979a scope link 
+192.168.185.139 dev cali2764f50fe5d scope link 
+192.168.185.140 dev cali5e8885e8569 scope link 
+192.168.185.141 dev cali3fcda51d926 scope link 
+192.168.185.142 dev calib28d3656331 scope link 
+192.168.185.143 dev cali41055936a3a scope link 
+192.168.185.146 dev cali2c525b16014 scope link 
+192.168.185.147 dev cali0d5e81fe326 scope link 
+192.168.185.148 dev cali21d82d09e10 scope link 
+192.168.185.150 dev cali4adfc3e201c scope link 
+192.168.185.151 dev cali859fc8c2dd6 scope link 
